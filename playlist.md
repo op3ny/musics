@@ -223,6 +223,24 @@
 - Luz Mala
 - El Espinazo de la Noche
 
+# Las Ligas Menores
+
+## Las Ligas Menores
+
+- Gran Ciudad
+- Renault Fuego
+- El Baile de Elvis
+- A 1200 Km
+- Accidente
+- Tema 7
+- Hoy Me Espera
+- Europa
+- Miércoles
+- Crecer
+- Tibet
+- Avenida Principal
+- 29 de Septiembre
+
 # Las Sombras
 
 ## Crudo
